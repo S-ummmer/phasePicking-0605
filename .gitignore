@@ -1,40 +1,99 @@
-﻿# Python
+# ============================================================
+# AI-Picker .gitignore
+# 规则：忽略大文件/生成文件，保留目录结构（.gitkeep）
+# ============================================================
+
+# ── Python 编译缓存 ──────────────────────────────────────────
 __pycache__/
 *.py[cod]
-*.class
+*.pyo
+*.pyd
 *.so
-.Python
-env/
-venv/
-ENV/
-.venv
-.pytest_cache/
-.coverage
-htmlcov/
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
 
-# IDE
+# ── 虚拟环境（不上传，别人自己装）───────────────────────────
+venv/
+venv313/
+ENV/
+env/
+.venv/
+site_packages/
+
+# ── IDE 配置 ─────────────────────────────────────────────────
 .idea/
 .vscode/
 *.swp
 *.swo
 .DS_Store
+Thumbs.db
 
-# 项目数据
-*.csv
-*.json
-*.xlsx
-*.db
+# ── 数据文件（体积大，不上传）────────────────────────────────
+# 原始数据
+data/raw/**/*.hdf5
+data/raw/**/*.h5
+data/raw/**/*.csv
+data/raw/**/*.mseed
+data/raw/**/*.sac
 
+# 处理后的中间数据
+data/processed/**/*.npy
+data/processed/**/*.npz
+data/processed/**/*.pt
 
-# 敏感信息
+# 划分 ID 文件（可由 prepare_data.py 重新生成）
+data/splits/*.json
+
+# !! 保留目录占位符（告诉别人这些目录要存在）
+!data/**/.gitkeep
+!data/.gitkeep
+
+# ── 模型检查点（单个几MB~几GB，不上传原始权重）──────────────
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.ckpt
+# !! 保留目录
+!checkpoints/.gitkeep
+
+# ── 训练日志 ──────────────────────────────────────────────────
+logs/
+# !! 保留目录
+!logs/.gitkeep
+
+# ── 结果图表（可重新生成）────────────────────────────────────
+results/figures/**/*.png
+results/figures/**/*.jpg
+results/figures/**/*.svg
+results/reports/**/*.html
+# !! 保留目录
+!results/**/.gitkeep
+!results/.gitkeep
+
+# ── 环境变量/敏感信息 ────────────────────────────────────────
 .env
 config.ini
 secrets.py
 *.pem
 *.key
 
-# 临时文件
+# ── 临时文件 ──────────────────────────────────────────────────
 *.tmp
 *.temp
 *.bak
 *.cache
+*.log
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ── pytest 缓存 ───────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── TensorBoard 事件文件 ─────────────────────────────────────
+*.tfevents.*
