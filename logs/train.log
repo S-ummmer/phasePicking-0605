@@ -1,0 +1,68 @@
+2026-06-04 16:09:32.224 | INFO     | utils.logger:setup_logger:67 - 日志系统初始化完成 → 文件: logs\train.log
+2026-06-04 16:09:32.234 | INFO     | __main__:explore_hdf5:50 - 数据集总样本数: 15
+2026-06-04 16:09:32.235 | INFO     | __main__:explore_hdf5:63 - 
+--- 样本 bucket0 ---
+2026-06-04 16:39:02.148 | INFO     | utils.logger:setup_logger:67 - 日志系统初始化完成 → 文件: logs\train.log
+2026-06-04 16:39:02.148 | INFO     | __main__:main:207 - ============================================================
+2026-06-04 16:39:02.148 | INFO     | __main__:main:208 -   地震AI震相拾取训练启动
+2026-06-04 16:39:02.148 | INFO     | __main__:main:209 -   模型: phasenet
+2026-06-04 16:39:02.148 | INFO     | __main__:main:210 -   配置: configs/config.yaml
+2026-06-04 16:39:02.148 | INFO     | __main__:main:211 - ============================================================
+2026-06-04 16:39:02.150 | INFO     | utils.config:save_config:85 - 配置已保存: logs\experiment_config.yaml
+2026-06-04 16:39:02.191 | INFO     | models.phasenet:__init__:127 - PhaseNet初始化完成，参数量: 262,347
+2026-06-04 16:39:02.192 | INFO     | models.factory:build_model:42 - 模型构建完成: PhaseNet
+2026-06-04 16:39:02.196 | INFO     | __main__:build_dataloaders:116 - 检测到数据集类型: iquique → data/raw\iquique
+2026-06-04 16:39:02.197 | INFO     | data.splitter:load_split:178 - 加载 train 集: 8,040 条
+2026-06-04 16:39:02.197 | INFO     | data.splitter:load_split:178 - 加载 val 集: 1,340 条
+2026-06-04 16:39:02.231 | INFO     | data.iquique_adapter:__init__:70 - IquiqueDataset: 从 data\raw\iquique\metadata.csv 加载了 13400 条元数据
+2026-06-04 16:39:02.236 | INFO     | data.iquique_adapter:__init__:90 -   当前分片包含 8040 条记录
+2026-06-04 16:39:02.268 | INFO     | data.iquique_adapter:__init__:70 - IquiqueDataset: 从 data\raw\iquique\metadata.csv 加载了 13400 条元数据
+2026-06-04 16:39:02.272 | INFO     | data.iquique_adapter:__init__:90 -   当前分片包含 1340 条记录
+2026-06-04 16:39:02.273 | INFO     | __main__:build_dataloaders:188 - DataLoader构建完成: 训练8040条, 验证1340条
+2026-06-04 16:39:02.273 | INFO     | models.factory:get_device:158 - 使用设备: cpu
+2026-06-04 16:39:03.457 | INFO     | training.trainer:__init__:126 - Trainer初始化完成: model=phasenet, device=cpu, lr=0.001
+2026-06-04 16:39:03.457 | INFO     | training.trainer:fit:252 - 开始训练: epochs=100, batch_size=64
+2026-06-04 16:45:28.226 | INFO     | utils.logger:setup_logger:67 - 日志系统初始化完成 → 文件: logs\train.log
+2026-06-04 16:45:28.226 | INFO     | __main__:main:207 - ============================================================
+2026-06-04 16:45:28.227 | INFO     | __main__:main:208 -   地震AI震相拾取训练启动
+2026-06-04 16:45:28.227 | INFO     | __main__:main:209 -   模型: phasenet
+2026-06-04 16:45:28.228 | INFO     | __main__:main:210 -   配置: configs/config.yaml
+2026-06-04 16:45:28.228 | INFO     | __main__:main:211 - ============================================================
+2026-06-04 16:45:28.230 | INFO     | utils.config:save_config:85 - 配置已保存: logs\experiment_config.yaml
+2026-06-04 16:45:28.241 | INFO     | models.phasenet:__init__:127 - PhaseNet初始化完成，参数量: 262,347
+2026-06-04 16:45:28.242 | INFO     | models.factory:build_model:42 - 模型构建完成: PhaseNet
+2026-06-04 16:45:28.243 | INFO     | __main__:build_dataloaders:116 - 检测到数据集类型: iquique → data/raw\iquique
+2026-06-04 16:45:28.247 | INFO     | data.splitter:load_split:178 - 加载 train 集: 8,040 条
+2026-06-04 16:45:28.248 | INFO     | data.splitter:load_split:178 - 加载 val 集: 1,340 条
+2026-06-04 16:45:28.281 | INFO     | data.iquique_adapter:__init__:70 - IquiqueDataset: 从 data\raw\iquique\metadata.csv 加载了 13400 条元数据
+2026-06-04 16:45:28.286 | INFO     | data.iquique_adapter:__init__:90 -   当前分片包含 8040 条记录
+2026-06-04 16:45:28.318 | INFO     | data.iquique_adapter:__init__:70 - IquiqueDataset: 从 data\raw\iquique\metadata.csv 加载了 13400 条元数据
+2026-06-04 16:45:28.323 | INFO     | data.iquique_adapter:__init__:90 -   当前分片包含 1340 条记录
+2026-06-04 16:45:28.324 | INFO     | __main__:build_dataloaders:188 - DataLoader构建完成: 训练8040条, 验证1340条
+2026-06-04 16:45:28.324 | INFO     | models.factory:get_device:158 - 使用设备: cpu
+2026-06-04 16:45:29.081 | INFO     | training.trainer:__init__:126 - Trainer初始化完成: model=phasenet, device=cpu, lr=0.001
+2026-06-04 16:45:29.081 | INFO     | training.trainer:fit:252 - 开始训练: epochs=100, batch_size=64
+2026-06-04 16:46:14.144 | INFO     | training.trainer:fit:272 - Epoch 000/100 | train_loss=0.5283 | val_loss=0.1964 | lr=1.00e-03 | time=45.1s
+2026-06-04 16:46:14.267 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:46:14.267 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.1964
+2026-06-04 16:47:21.946 | INFO     | training.trainer:fit:272 - Epoch 001/100 | train_loss=0.1444 | val_loss=0.1059 | lr=1.00e-03 | time=67.7s
+2026-06-04 16:47:21.957 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:47:21.957 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.1059
+2026-06-04 16:48:06.395 | INFO     | training.trainer:fit:272 - Epoch 002/100 | train_loss=0.0906 | val_loss=0.0749 | lr=9.99e-04 | time=44.4s
+2026-06-04 16:48:06.406 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:48:06.406 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.0749
+2026-06-04 16:48:52.758 | INFO     | training.trainer:fit:272 - Epoch 003/100 | train_loss=0.0683 | val_loss=0.0620 | lr=9.98e-04 | time=46.4s
+2026-06-04 16:48:52.767 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:48:52.767 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.0620
+2026-06-04 16:49:40.208 | INFO     | training.trainer:fit:272 - Epoch 004/100 | train_loss=0.0582 | val_loss=0.0524 | lr=9.96e-04 | time=47.4s
+2026-06-04 16:49:40.218 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:49:40.218 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.0524
+2026-06-04 16:50:26.057 | INFO     | training.trainer:fit:272 - Epoch 005/100 | train_loss=0.0522 | val_loss=0.0494 | lr=9.94e-04 | time=45.8s
+2026-06-04 16:50:26.066 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:50:26.067 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.0494
+2026-06-04 16:51:20.226 | INFO     | training.trainer:fit:272 - Epoch 006/100 | train_loss=0.0490 | val_loss=0.0484 | lr=9.91e-04 | time=54.2s
+2026-06-04 16:51:20.245 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:51:20.246 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.0484
+2026-06-04 16:54:47.609 | INFO     | training.trainer:fit:272 - Epoch 007/100 | train_loss=0.0469 | val_loss=0.0450 | lr=9.88e-04 | time=207.4s
+2026-06-04 16:54:47.620 | INFO     | models.factory:save_checkpoint:103 - 检查点已保存: checkpoints\best_model.pt
+2026-06-04 16:54:47.621 | INFO     | training.trainer:fit:288 -   ★ 新最优模型！val_loss=0.0450
